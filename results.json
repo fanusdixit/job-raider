@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:55:48Z",
+  "generated_at": "2026-12-07T17:57:17Z",
   "tool_version": "0.1.0",
   "searches": [
     {
@@ -8,12 +8,92 @@
       "name": "Comunicazione e uffici stampa",
       "items": [
         {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/spaceconomy/armi-spaziali-la-cina-alza-la-posta-il-debito-di-resilienza-delleuropa/",
+          "title": "Armi spaziali, la Cina alza la posta: il debito di resilienza dell’Europa",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/spaceconomy/armi-spaziali-la-cina-alza-la-posta-il-debito-di-resilienza-delleuropa/",
+          "published_at": "2026-12-07T11:09:00Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/ai-agentica-governance-debole-servizi-it-critici-a-rischio-nel-40-delle-organizzazioni/",
+          "title": "AI agentica, governance debole: servizi IT critici a rischio nel 40% delle organizzazioni",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/ai-agentica-governance-debole-servizi-it-critici-a-rischio-nel-40-delle-organizzazioni/",
+          "published_at": "2026-12-07T11:03:00Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/itu-svolta-ai-vertici-leadership-femminile-e-asse-usa-ue-per-il-futuro-di-internet/",
+          "title": "Itu, svolta ai vertici: leadership femminile e asse Usa-Ue per il futuro di Internet",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/itu-svolta-ai-vertici-leadership-femminile-e-asse-usa-ue-per-il-futuro-di-internet/",
+          "published_at": "2026-12-07T10:41:00Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/comunicazioni-satellitari-nuovo-valore-per-gli-amplificatori-di-potenza-al-via-un-ecosistema-integrato/",
+          "title": "Comunicazioni satellitari, nuovo valore per gli amplificatori di potenza. Al via un ecosistema integrato",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/comunicazioni-satellitari-nuovo-valore-per-gli-amplificatori-di-potenza-al-via-un-ecosistema-integrato/",
+          "published_at": "2026-12-07T10:02:00Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/data-center-le-ricette-contro-il-ritardo-ue-grandi-hub-ai-al-nord-e-capacita-di-calcolo-nei-distretti-industriali/",
+          "title": "Data center, le ricette contro il ritardo UE: grandi hub AI al Nord e capacità di calcolo nei distretti industriali",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/data-center-le-ricette-contro-il-ritardo-ue-grandi-hub-ai-al-nord-e-capacita-di-calcolo-nei-distretti-industriali/",
+          "published_at": "2026-12-07T09:00:00Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/la-core-network-diventa-as-a-service-costi-abbattuti-e-accelerazione-sui-nuovi-business/",
+          "title": "La core network diventa as a service: costi abbattuti e accelerazione sui nuovi business",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/la-core-network-diventa-as-a-service-costi-abbattuti-e-accelerazione-sui-nuovi-business/",
+          "published_at": "2026-12-07T08:30:00Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/camini-in-festa-per-san-nicola-per-noi-e-natale/",
+          "title": "Camini in festa per San Nicola: “Per noi è Natale”",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/camini-in-festa-per-san-nicola-per-noi-e-natale/",
+          "published_at": "2026-12-06T17:49:32Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/addio-al-giornalista-mario-pellizzari/",
+          "title": "Addio al giornalista Mario Pellizzari",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/addio-al-giornalista-mario-pellizzari/",
+          "published_at": "2026-12-06T15:58:23Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
           "dedupe_id": "https://www.giornalistitalia.it/notizia-oggi-concreta-solidarieta-ai-cugini-di-vercelli/",
           "title": "Notizia Oggi: concreta solidarietà ai cugini di Vercelli",
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/notizia-oggi-concreta-solidarieta-ai-cugini-di-vercelli/",
           "published_at": "2026-12-06T11:37:49Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -23,7 +103,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/grave-lutto-per-il-nostro-pierluigi-roesler-franz/",
           "published_at": "2026-12-05T19:14:49Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -33,7 +113,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/il-kiwi-da-frutto-orientale-a-identita-calabrese/",
           "published_at": "2026-12-05T17:33:52Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -43,7 +123,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/corriere-della-sera-in-sciopero-ma-cairo-non-cede/",
           "published_at": "2026-12-04T20:06:25Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -53,7 +133,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/spaceconomy/spazio-accordo-in-consiglio-ue-sulla-riforma-delleuspa/",
           "published_at": "2026-12-04T15:11:17Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -63,7 +143,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/telco/tlc-cicchetti-inwit-europa-garantisca-stabilita-normativa/",
           "published_at": "2026-12-04T13:33:59Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -73,7 +153,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/pa-digitale/it-wallet-su-app-io-il-portafoglio-digitale-e-aperto-a-tutti/",
           "published_at": "2026-12-04T13:14:50Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -83,7 +163,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/digital-economy/streaming-sport-serie-tv-fibra-19-90-euro-attivazione-gratis/",
           "published_at": "2026-12-04T10:47:57Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -153,7 +233,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/unirai-e-figec-grave-aver-registrato-corsini/",
           "published_at": "2026-12-03T15:53:29Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -193,7 +273,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/omicidio-luca-esposito-giudizio-immediato/",
           "published_at": "2026-12-03T10:57:21Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -243,7 +323,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/premio-tg-poste-a-irene-di-castelnuovo/",
           "published_at": "2026-12-02T22:02:25Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -253,7 +333,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/la-rai-pensa-a-un-nuovo-concorso-per-giornalisti/",
           "published_at": "2026-12-02T18:08:46Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -313,7 +393,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/zibibbo-tre-storie-tra-costa-viola-e-vibonese/",
           "published_at": "2026-12-01T22:15:25Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -323,7 +403,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/esami-giornalisti-i-bocciati-chiedono-chiarezza/",
           "published_at": "2026-12-01T15:01:18Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -433,7 +513,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/una-piccola-formalita-per-pilar-fogliati/",
           "published_at": "2026-11-30T22:05:01Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2655,12 +2735,22 @@
       "name": "Concorsi PA — Lazio e Campania",
       "items": [
         {
+          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/07/avviso-pubblico-assegnazione-di-contributi-per-progetti-educativi-integrati-di-prevenzione-e-contrasto-del-bullismo-e-del-cyberbullismo-di-educazione-al-rispetto-alle-pari-opportunita-alle-relazion/",
+          "title": "Avviso pubblico-Assegnazione di contributi per progetti educativi integrati di prevenzione e contrasto del bullismo e del cyberbullismo, di educazione al rispetto, alle pari opportunità, alle relazioni e all’affettività",
+          "source": "USR Lazio",
+          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/07/avviso-pubblico-assegnazione-di-contributi-per-progetti-educativi-integrati-di-prevenzione-e-contrasto-del-bullismo-e-del-cyberbullismo-di-educazione-al-rispetto-alle-pari-opportunita-alle-relazion/",
+          "published_at": "2026-12-07T12:54:39Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
+          "search_id": "concorsi_pa",
+          "search_name": "Concorsi PA — Lazio e Campania"
+        },
+        {
           "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/04/protocollo-di-intesa-tra-ufficio-scolastico-regionale-per-il-lazio-e-universita-lumsa/",
           "title": "Protocollo di intesa tra Ufficio Scolastico Regionale per il Lazio e Università LUMSA",
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/04/protocollo-di-intesa-tra-ufficio-scolastico-regionale-per-il-lazio-e-universita-lumsa/",
           "published_at": "2026-12-04T12:07:57Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2871,7 +2961,7 @@
           "source": "Liceo Leonardo da Vinci — Terracina (ultime news)",
           "url": "https://www.liceoterracina.edu.it/pagine/avviso-n-1326-27-alla-comunit-scolastica-",
           "published_at": "2026-12-04T00:00:00Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2911,7 +3001,7 @@
           "source": "IC Via Aretusa (Roma)",
           "url": "https://www.icaretusa.edu.it/uncategorized/avviso-di-malfunzionamento-servizio-email-dellistituto/",
           "published_at": "2026-11-13T10:02:10Z",
-          "last_seen_at": "2026-12-06T14:55:48Z",
+          "last_seen_at": "2026-12-07T17:57:17Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -3176,7 +3266,7 @@
       "search_name": "Concorsi PA — Lazio e Campania",
       "source_label": "USR Lazio",
       "status": "ok",
-      "item_count": 1,
+      "item_count": 2,
       "error_detail": null
     },
     {
@@ -3184,7 +3274,7 @@
       "search_name": "Comunicazione e uffici stampa",
       "source_label": "Giornalisti Italia",
       "status": "ok",
-      "item_count": 14,
+      "item_count": 13,
       "error_detail": null
     },
     {
