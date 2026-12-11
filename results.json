@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:40:33Z",
+  "generated_at": "2026-12-11T22:42:14Z",
   "tool_version": "0.1.0",
   "searches": [
     {
@@ -8,12 +8,122 @@
       "name": "Comunicazione e uffici stampa",
       "items": [
         {
+          "dedupe_id": "https://www.giornalistitalia.it/askanews-apre-una-sede-a-napoli/",
+          "title": "Askanews apre una sede a Napoli",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/askanews-apre-una-sede-a-napoli/",
+          "published_at": "2026-12-11T17:14:45Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/lazienda-ospedaliera-di-cosenza-cerca-giornalista/",
+          "title": "L’Azienda Ospedaliera di Cosenza cerca giornalista",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/lazienda-ospedaliera-di-cosenza-cerca-giornalista/",
+          "published_at": "2026-12-11T14:15:48Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/fiber-sensing-brevetto-italiano-per-monitorare-gli-edifici-con-le-reti-ftth/",
+          "title": "Fiber sensing, brevetto italiano per monitorare gli edifici con le reti Ftth",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/fiber-sensing-brevetto-italiano-per-monitorare-gli-edifici-con-le-reti-ftth/",
+          "published_at": "2026-12-11T12:05:37Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/digital-networks-act-licenze-frequenze-20-anni-poteri-stati/",
+          "title": "Digital Networks Act, proposta di compromesso sulle frequenze: più poteri agli Stati",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/digital-networks-act-licenze-frequenze-20-anni-poteri-stati/",
+          "published_at": "2026-12-11T09:45:10Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/il-newyorkese-diventa-piattaforma-multimediale/",
+          "title": "Il Newyorkese diventa piattaforma multimediale",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/il-newyorkese-diventa-piattaforma-multimediale/",
+          "published_at": "2026-12-11T09:17:11Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/core-network-scatta-lera-ai-native-come-cambiano-le-reti-e-il-business-delle-telco/",
+          "title": "Core network, scatta l’era AI-native: come cambiano le reti e il business delle telco",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/core-network-scatta-lera-ai-native-come-cambiano-le-reti-e-il-business-delle-telco/",
+          "published_at": "2026-12-11T09:16:00Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/allarme-cybersecurity-valanga-di-dispositivi-consumer-nelle-reti-critiche-di-industria-e-sanita/",
+          "title": "Allarme cybersecurity: valanga di dispositivi consumer nelle reti critiche di industria e sanità",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/allarme-cybersecurity-valanga-di-dispositivi-consumer-nelle-reti-critiche-di-industria-e-sanita/",
+          "published_at": "2026-12-11T09:00:00Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/cloud/cloud-ovhcloud-celebra-un-anno-di-3-az-in-italia-oltre-mille-clienti-e-nuovi-servizi/",
+          "title": "Cloud, OVHcloud celebra un anno di 3-AZ in Italia: oltre mille clienti e nuovi servizi",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/cloud/cloud-ovhcloud-celebra-un-anno-di-3-az-in-italia-oltre-mille-clienti-e-nuovi-servizi/",
+          "published_at": "2026-12-11T09:00:00Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/data-center-gli-hyperscaler-spingono-la-colocation-ricavi-oltre-i-20-miliardi-in-un-trimestre/",
+          "title": "Data center, gli hyperscaler spingono la colocation: ricavi oltre i 20 miliardi in un trimestre",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/data-center-gli-hyperscaler-spingono-la-colocation-ricavi-oltre-i-20-miliardi-in-un-trimestre/",
+          "published_at": "2026-12-11T08:42:00Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/ai-agentica-nel-2027-svolta-nel-customer-care-assistenti-digitali-sempre-piu-skillati/",
+          "title": "AI agentica, nel 2027 svolta nel customer care: assistenti digitali sempre più “skillati”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/ai-agentica-nel-2027-svolta-nel-customer-care-assistenti-digitali-sempre-piu-skillati/",
+          "published_at": "2026-12-11T08:30:00Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/quantum-computing/crittografia-post-quantistica-anitec-assinform-serve-una-roadmap-nazionale/",
+          "title": "Crittografia post-quantistica, Anitec-Assinform: “Serve una roadmap nazionale”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/quantum-computing/crittografia-post-quantistica-anitec-assinform-serve-una-roadmap-nazionale/",
+          "published_at": "2026-12-11T05:00:00Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
           "dedupe_id": "https://www.giornalistitalia.it/addio-al-giornalista-gustavo-delgado/",
           "title": "Addio al giornalista Gustavo Delgado",
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-al-giornalista-gustavo-delgado/",
           "published_at": "2026-12-10T21:22:22Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -23,7 +133,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-vignola-cerca-giornalista/",
           "published_at": "2026-12-10T19:29:26Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -33,7 +143,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/telco/ericsson-entra-nella-rete-ran-di-fastweb-focus-su-reti-autonome-e-intelligenti/",
           "published_at": "2026-12-10T14:59:30Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -43,7 +153,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/pa-digitale/citta-italiane-piu-digitali-ma-lai-aumenta-i-divari-la-sfida-e-culturale-prima-che-tecnologica/",
           "published_at": "2026-12-10T14:16:52Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -133,7 +243,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/un-giocattolo-per-amico-e-il-valore-della-generosita/",
           "published_at": "2026-12-09T22:28:04Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -243,7 +353,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/vero-bella-e-il-regalo-sotto-lalbero/",
           "published_at": "2026-12-08T22:33:55Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -253,7 +363,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/ad-maiora-25-anni-di-successi/",
           "published_at": "2026-12-08T21:33:44Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -263,7 +373,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-italo-cicci-primo-volto-rai-dal-parlamento/",
           "published_at": "2026-12-07T22:30:47Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -353,7 +463,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/camini-in-festa-per-san-nicola-per-noi-e-natale/",
           "published_at": "2026-12-06T17:49:32Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -363,7 +473,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-al-giornalista-mario-pellizzari/",
           "published_at": "2026-12-06T15:58:23Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -373,7 +483,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/notizia-oggi-concreta-solidarieta-ai-cugini-di-vercelli/",
           "published_at": "2026-12-06T11:37:49Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -383,7 +493,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/grave-lutto-per-il-nostro-pierluigi-roesler-franz/",
           "published_at": "2026-12-05T19:14:49Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2408,66 +2518,6 @@
           "search_name": "Comunicazione e uffici stampa"
         },
         {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/inwit-cassa-a-96-confermati-i-target-rimane-il-nodo-msa/",
-          "title": "Inwit, cassa a +9,6%, confermati i target. Rimane il nodo MSA",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/inwit-cassa-a-96-confermati-i-target-rimane-il-nodo-msa/",
-          "published_at": "2026-11-11T11:45:55Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/sovranita-digitale-nel-2030-sara-strategica-per-la-sicurezza-nazionale-il-90-delle-aziende-ue-si-prepara/",
-          "title": "Sovranità digitale: nel 2030 sarà strategica per la sicurezza nazionale. Il 90% delle aziende UE si prepara",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/sovranita-digitale-nel-2030-sara-strategica-per-la-sicurezza-nazionale-il-90-delle-aziende-ue-si-prepara/",
-          "published_at": "2026-11-11T11:23:49Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/tim-rafforza-le-prestazioni-e-torna-investment-grade-labriola-abbiamo-ritrovato-solidita-industriale-e-finanziaria/",
-          "title": "Tim rafforza le prestazioni e torna investment grade. Labriola: “Abbiamo ritrovato solidità industriale e finanziaria”",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/tim-rafforza-le-prestazioni-e-torna-investment-grade-labriola-abbiamo-ritrovato-solidita-industriale-e-finanziaria/",
-          "published_at": "2026-11-11T11:12:51Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/digitale-lallarme-delle-imprese-litalia-rischia-di-perdere-competitivita/",
-          "title": "Digitale, l’allarme delle imprese: l’Italia rischia di perdere competitività",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/digitale-lallarme-delle-imprese-litalia-rischia-di-perdere-competitivita/",
-          "published_at": "2026-11-11T11:07:50Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/cyber-security/post-quantum-criptography-italia-in-ritardo-telco-tra-i-settori-strategici-piu-a-rischio/",
-          "title": "Post-quantum criptography, Italia in ritardo. Telco tra i settori strategici più a rischio",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/cyber-security/post-quantum-criptography-italia-in-ritardo-telco-tra-i-settori-strategici-piu-a-rischio/",
-          "published_at": "2026-11-11T10:18:53Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/space-economy/ntt-e-laccordo-a-cinque-sulle-mega-costellazioni-satellitari-allo-studio-anche-i-data-center-nello-spazio/",
-          "title": "NTT e l’accordo a cinque sulle mega-costellazioni satellitari: allo studio anche i data center nello spazio",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/space-economy/ntt-e-laccordo-a-cinque-sulle-mega-costellazioni-satellitari-allo-studio-anche-i-data-center-nello-spazio/",
-          "published_at": "2026-11-11T10:14:08Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
           "dedupe_id": "https://www.giornalistitalia.it/comune-di-salerno-cerca-2-giornalisti/",
           "title": "Comune di Salerno cerca 2 giornalisti",
           "source": "Giornalisti Italia",
@@ -2484,46 +2534,6 @@
           "url": "https://www.giornalistitalia.it/tomas-beltran-un-omicidio-annunciato/",
           "published_at": "2026-11-10T16:30:16Z",
           "last_seen_at": "2026-11-16T14:21:53Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/fibra-aruba-pro-connessione-aziendale-attivazione-gratuita-ip-statico/",
-          "title": "Fibra Aruba Pro per aziende: connessione a 2,5 Giga con attivazione gratuita, 4 canali voce e IP statico a 27,78 euro al mese IVA esclusa",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/fibra-aruba-pro-connessione-aziendale-attivazione-gratuita-ip-statico/",
-          "published_at": "2026-11-10T12:44:27Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/banda-ultralarga-open-fiber-e-upi-rinnovano-lintesa-fibra-piu-veloce-e-servizi-smart-nei-territori/",
-          "title": "Banda ultralarga, Open Fiber e UPI rinnovano l’intesa: fibra più veloce e servizi smart nei territori",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/banda-ultralarga-open-fiber-e-upi-rinnovano-lintesa-fibra-piu-veloce-e-servizi-smart-nei-territori/",
-          "published_at": "2026-11-10T11:40:58Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/5g/private-5g-un-mercato-di-nicchia-cloud-e-ai-le-leve-delle-telco-per-creare-valore/",
-          "title": "Private 5G un mercato di nicchia. Cloud e AI le leve delle telco per creare valore",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/5g/private-5g-un-mercato-di-nicchia-cloud-e-ai-le-leve-delle-telco-per-creare-valore/",
-          "published_at": "2026-11-10T11:24:07Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-nella-pa-ecco-le-linee-guida-agid-come-adottarla-gestirla-e-controllarla/",
-          "title": "Intelligenza artificiale nella PA, ecco le linee guida AgID: come adottarla, gestirla e controllarla",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-nella-pa-ecco-le-linee-guida-agid-come-adottarla-gestirla-e-controllarla/",
-          "published_at": "2026-11-10T10:40:24Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2636,26 +2646,6 @@
           "last_seen_at": "2026-11-12T14:19:48Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.giornalistitalia.it/allarme-bomba-evacuati-rte-e-irish-independent/",
-          "title": "Allarme bomba: evacuati Rté e Irish Independent",
-          "source": "Giornalisti Italia",
-          "url": "https://www.giornalistitalia.it/allarme-bomba-evacuati-rte-e-irish-independent/",
-          "published_at": "2026-11-06T15:25:49Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.giornalistitalia.it/qn-un-patto-coi-lettori-liberi-di-darci-torto/",
-          "title": "QN: “Un patto coi lettori Liberi di darci torto”",
-          "source": "Giornalisti Italia",
-          "url": "https://www.giornalistitalia.it/qn-un-patto-coi-lettori-liberi-di-darci-torto/",
-          "published_at": "2026-11-05T22:39:44Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
         }
       ]
     },
@@ -2663,6 +2653,16 @@
       "id": "comunicazione_pa",
       "name": "Comunicazione PA e Ufficio Stampa",
       "items": [
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/lazienda-ospedaliera-di-cosenza-cerca-giornalista/",
+          "title": "L’Azienda Ospedaliera di Cosenza cerca giornalista",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/lazienda-ospedaliera-di-cosenza-cerca-giornalista/",
+          "published_at": "2026-12-11T14:15:48Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "comunicazione_pa",
+          "search_name": "Comunicazione PA e Ufficio Stampa"
+        },
         {
           "dedupe_id": "https://www.giornalistitalia.it/comune-di-tivoli-cerca-giornalista/",
           "title": "Comune di Tivoli cerca giornalista",
@@ -2684,6 +2684,26 @@
       "id": "concorsi_pa",
       "name": "Concorsi PA — Lazio e Campania",
       "items": [
+        {
+          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/11/concorso-ordinario-2026-scuola-dellinfanzia-e-primaria-d-d-g-n-2864-2026/",
+          "title": "Concorso ordinario 2026 – scuola dell’infanzia e primaria – D.D.G. n. 2864/2026",
+          "source": "USR Lazio",
+          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/11/concorso-ordinario-2026-scuola-dellinfanzia-e-primaria-d-d-g-n-2864-2026/",
+          "published_at": "2026-12-11T16:20:23Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "concorsi_pa",
+          "search_name": "Concorsi PA — Lazio e Campania"
+        },
+        {
+          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/11/concorso-ordinario-2026-scuola-secondaria-di-primo-e-secondo-grado-d-d-g-n-2865-2026/",
+          "title": "Concorso ordinario 2026 – scuola secondaria di primo e secondo grado – D.D.G. n. 2865/2026",
+          "source": "USR Lazio",
+          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/11/concorso-ordinario-2026-scuola-secondaria-di-primo-e-secondo-grado-d-d-g-n-2865-2026/",
+          "published_at": "2026-12-11T16:18:26Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
+          "search_id": "concorsi_pa",
+          "search_name": "Concorsi PA — Lazio e Campania"
+        },
         {
           "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/07/avviso-pubblico-assegnazione-di-contributi-per-progetti-educativi-integrati-di-prevenzione-e-contrasto-del-bullismo-e-del-cyberbullismo-di-educazione-al-rispetto-alle-pari-opportunita-alle-relazion/",
           "title": "Avviso pubblico-Assegnazione di contributi per progetti educativi integrati di prevenzione e contrasto del bullismo e del cyberbullismo, di educazione al rispetto, alle pari opportunità, alle relazioni e all’affettività",
@@ -2863,26 +2883,6 @@
           "last_seen_at": "2026-11-12T14:19:48Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
-        },
-        {
-          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/11/09/iniziative-e-progetti-per-la-s-2026-27-fip-comitato-regionale-lazio-ix-edizione-nba-jr-school-cup-league/",
-          "title": "Iniziative e Progetti per l’a.s. 2026/27. FIP Comitato Regionale Lazio IX Edizione “NBA Jr School Cup League”",
-          "source": "USR Lazio",
-          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/11/09/iniziative-e-progetti-per-la-s-2026-27-fip-comitato-regionale-lazio-ix-edizione-nba-jr-school-cup-league/",
-          "published_at": "2026-11-09T07:47:43Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "concorsi_pa",
-          "search_name": "Concorsi PA — Lazio e Campania"
-        },
-        {
-          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/11/06/avviso-pubblico-progetto-concorso-campagna-per-la-promozione-della-filiera-della-pasta/",
-          "title": "Avviso pubblico: Progetto-concorso “Campagna per la promozione della filiera della pasta”",
-          "source": "USR Lazio",
-          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/11/06/avviso-pubblico-progetto-concorso-campagna-per-la-promozione-della-filiera-della-pasta/",
-          "published_at": "2026-11-06T16:44:57Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
-          "search_id": "concorsi_pa",
-          "search_name": "Concorsi PA — Lazio e Campania"
         }
       ]
     },
@@ -2901,7 +2901,7 @@
           "source": "Liceo Leonardo da Vinci — Terracina (ultime news)",
           "url": "https://www.liceoterracina.edu.it/pagine/avviso-n-1326-27-alla-comunit-scolastica-",
           "published_at": "2026-12-04T00:00:00Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2941,7 +2941,7 @@
           "source": "IC Via Aretusa (Roma)",
           "url": "https://www.icaretusa.edu.it/uncategorized/avviso-di-malfunzionamento-servizio-email-dellistituto/",
           "published_at": "2026-11-13T10:02:10Z",
-          "last_seen_at": "2026-12-10T21:40:33Z",
+          "last_seen_at": "2026-12-11T22:42:14Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2992,16 +2992,6 @@
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/11/10/avviso-pubblico-per-lindividuazione-della-scuola-polo-regionale-per-il-conferimento-degli-incarichi-di-osservatore-esterno-invalsi-per-la-s-2026-2027/",
           "published_at": "2026-11-10T11:53:17Z",
           "last_seen_at": "2026-11-12T14:19:48Z",
-          "search_id": "pnrr_orientamento",
-          "search_name": "PNRR — Orientatrice / Esperto esterno"
-        },
-        {
-          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/11/06/avviso-pubblico-progetto-concorso-campagna-per-la-promozione-della-filiera-della-pasta/",
-          "title": "Avviso pubblico: Progetto-concorso “Campagna per la promozione della filiera della pasta”",
-          "source": "USR Lazio — Aree tematiche",
-          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/11/06/avviso-pubblico-progetto-concorso-campagna-per-la-promozione-della-filiera-della-pasta/",
-          "published_at": "2026-11-06T16:44:57Z",
-          "last_seen_at": "2026-11-11T13:16:08Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -3194,7 +3184,7 @@
       "search_name": "Comunicazione e uffici stampa",
       "source_label": "Giornalisti Italia",
       "status": "ok",
-      "item_count": 12,
+      "item_count": 13,
       "error_detail": null
     },
     {
@@ -3218,7 +3208,7 @@
       "search_name": "Comunicazione PA e Ufficio Stampa",
       "source_label": "Giornalisti Italia",
       "status": "ok",
-      "item_count": 0,
+      "item_count": 1,
       "error_detail": null
     },
     {
