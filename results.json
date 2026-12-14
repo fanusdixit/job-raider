@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:39:47Z",
+  "generated_at": "2026-12-14T23:58:11Z",
   "tool_version": "0.1.0",
   "searches": [
     {
@@ -8,12 +8,102 @@
       "name": "Comunicazione e uffici stampa",
       "items": [
         {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/ericsson-missori-accelerare-sul-5g-standalone-lai-cambia-le-regole-del-gioco/",
+          "title": "Ericsson, Missori: “Accelerare sul 5G Standalone, l’AI cambia le regole del gioco”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/ericsson-missori-accelerare-sul-5g-standalone-lai-cambia-le-regole-del-gioco/",
+          "published_at": "2026-12-14T13:15:30Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/space-economy/droni-trasporto-merci-e-difesa-spingono-il-mercato-italiano-nel-2032-varra-piu-di-14-miliardi/",
+          "title": "Droni, trasporto merci e difesa spingono il mercato italiano: nel 2032 varrà più di 1,4 miliardi",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/space-economy/droni-trasporto-merci-e-difesa-spingono-il-mercato-italiano-nel-2032-varra-piu-di-14-miliardi/",
+          "published_at": "2026-12-14T12:25:18Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/lavoro-carriere/competenze/stem-fibercop-punta-sulle-donne-sei-borse-di-studio-al-politecnico-di-torino/",
+          "title": "Stem, FiberCop punta sulle donne: sei borse di studio al Politecnico di Torino",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/lavoro-carriere/competenze/stem-fibercop-punta-sulle-donne-sei-borse-di-studio-al-politecnico-di-torino/",
+          "published_at": "2026-12-14T09:34:00Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-nella-pa-come-decidere-dove-investire/",
+          "title": "Cybersecurity nella Pa, come decidere dove investire",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-nella-pa-come-decidere-dove-investire/",
+          "published_at": "2026-12-14T09:28:21Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/opnet-il-wholesale-oltre-la-rete-semplifica-la-complessita-e-libera-il-business/",
+          "title": "Il wholesale oltre la rete: semplifica la complessità e libera il business",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/opnet-il-wholesale-oltre-la-rete-semplifica-la-complessita-e-libera-il-business/",
+          "published_at": "2026-12-14T09:01:00Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/non-e-troppo-tardi-per-la-sovranita-digitale-e-tardi-per-chi-pensa-di-non-essere-un-bersaglio/",
+          "title": "Non è troppo tardi per la sovranità digitale. È tardi per chi pensa di non essere un bersaglio",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/non-e-troppo-tardi-per-la-sovranita-digitale-e-tardi-per-chi-pensa-di-non-essere-un-bersaglio/",
+          "published_at": "2026-12-14T08:15:00Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/la-sfida-dellai-agentica-per-le-tlc-dallefficienza-operativa-ai-nuovi-modelli-di-business/",
+          "title": "La sfida dell’AI agentica per le Tlc: dall’efficienza operativa ai nuovi modelli di business",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/la-sfida-dellai-agentica-per-le-tlc-dallefficienza-operativa-ai-nuovi-modelli-di-business/",
+          "published_at": "2026-12-14T08:12:00Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/reti-mobili-alla-prova-della-sfida-energetica-piu-collaborazione-tra-telco-e-tower-company/",
+          "title": "Reti mobili alla prova della sfida energetica: più collaborazione tra telco e tower company",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/reti-mobili-alla-prova-della-sfida-energetica-piu-collaborazione-tra-telco-e-tower-company/",
+          "published_at": "2026-12-14T08:00:00Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/aruba-fibra-offerte-2-5-gbps-costi-canone-mensile/",
+          "title": "Aruba Fibra, connessione fino a 2,5 Gbps da 24,90 euro al mese: costi e caratteristiche delle offerte",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/aruba-fibra-offerte-2-5-gbps-costi-canone-mensile/",
+          "published_at": "2026-12-14T06:21:00Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
           "dedupe_id": "https://www.giornalistitalia.it/mestieri-della-tv-il-talento-resta-protagonista/",
           "title": "Mestieri della Tv: il talento resta protagonista",
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/mestieri-della-tv-il-talento-resta-protagonista/",
           "published_at": "2026-12-13T19:17:10Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -23,7 +113,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/troupe-di-rainews24-aggredita-a-roma/",
           "published_at": "2026-12-13T17:53:34Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -33,7 +123,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-al-giornalista-alessandro-caprettini/",
           "published_at": "2026-12-13T10:32:14Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -43,7 +133,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/corriere-della-sera-incontro-il-17-dicembre/",
           "published_at": "2026-12-12T18:28:18Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -53,7 +143,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-cremona-cerca-giornalista/",
           "published_at": "2026-12-12T17:24:49Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -63,7 +153,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/askanews-apre-una-sede-a-napoli/",
           "published_at": "2026-12-11T17:14:45Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -73,7 +163,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/lazienda-ospedaliera-di-cosenza-cerca-giornalista/",
           "published_at": "2026-12-11T14:15:48Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -83,7 +173,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/telco/fiber-sensing-brevetto-italiano-per-monitorare-gli-edifici-con-le-reti-ftth/",
           "published_at": "2026-12-11T12:05:37Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -103,7 +193,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/il-newyorkese-diventa-piattaforma-multimediale/",
           "published_at": "2026-12-11T09:17:11Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -173,7 +263,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-al-giornalista-gustavo-delgado/",
           "published_at": "2026-12-10T21:22:22Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -183,7 +273,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-vignola-cerca-giornalista/",
           "published_at": "2026-12-10T19:29:26Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -293,7 +383,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/un-giocattolo-per-amico-e-il-valore-della-generosita/",
           "published_at": "2026-12-09T22:28:04Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -403,7 +493,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/vero-bella-e-il-regalo-sotto-lalbero/",
           "published_at": "2026-12-08T22:33:55Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2549,7 +2639,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-cremona-cerca-giornalista/",
           "published_at": "2026-12-12T17:24:49Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2559,7 +2649,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/lazienda-ospedaliera-di-cosenza-cerca-giornalista/",
           "published_at": "2026-12-11T14:15:48Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2590,7 +2680,7 @@
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/11/concorso-ordinario-2026-scuola-dellinfanzia-e-primaria-d-d-g-n-2864-2026/",
           "published_at": "2026-12-11T16:20:23Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2600,7 +2690,7 @@
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/11/concorso-ordinario-2026-scuola-secondaria-di-primo-e-secondo-grado-d-d-g-n-2865-2026/",
           "published_at": "2026-12-11T16:18:26Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2831,7 +2921,7 @@
           "source": "IC Via Aretusa (Roma)",
           "url": "https://www.icaretusa.edu.it/uncategorized/avviso-di-malfunzionamento-servizio-email-dellistituto/",
           "published_at": "2026-11-13T10:02:10Z",
-          "last_seen_at": "2026-12-13T20:39:47Z",
+          "last_seen_at": "2026-12-14T23:58:11Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2906,7 +2996,7 @@
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "Liceo Leonardo da Vinci — Terracina (ultime news)",
       "status": "ok",
-      "item_count": 1,
+      "item_count": 0,
       "error_detail": null
     },
     {
@@ -3034,7 +3124,7 @@
       "search_name": "Comunicazione e uffici stampa",
       "source_label": "Giornalisti Italia",
       "status": "ok",
-      "item_count": 13,
+      "item_count": 12,
       "error_detail": null
     },
     {
