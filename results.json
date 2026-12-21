@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T11:26:02Z",
+  "generated_at": "2026-12-21T13:52:51Z",
   "tool_version": "0.1.0",
   "searches": [
     {
@@ -8,12 +8,112 @@
       "name": "Comunicazione e uffici stampa",
       "items": [
         {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/tlc-accordo-da-2035-miliardi-per-sfr-il-consolidamento-francese-banco-di-prova-per-leuropa/",
+          "title": "Tlc, accordo da 20,35 miliardi per Sfr: il consolidamento francese banco di prova per l’Europa",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/tlc-accordo-da-2035-miliardi-per-sfr-il-consolidamento-francese-banco-di-prova-per-leuropa/",
+          "published_at": "2026-12-21T11:54:30Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/de-carolis-il-futuro-delle-telco-passa-dallintegrazione-tra-connettivita-e-capacita-di-calcolo/",
+          "title": "De Carolis: “Il futuro delle telco passa dall’integrazione tra connettività e capacità di calcolo”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/de-carolis-il-futuro-delle-telco-passa-dallintegrazione-tra-connettivita-e-capacita-di-calcolo/",
+          "published_at": "2026-12-21T11:45:06Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/sovranita-digitale-almaviva-accelera-sullai-45-milioni-da-cdp/",
+          "title": "Sovranità digitale, Almaviva accelera sull’AI: 45 milioni da Cdp",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/sovranita-digitale-almaviva-accelera-sullai-45-milioni-da-cdp/",
+          "published_at": "2026-12-21T11:25:40Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/fibercop-rinnova-il-sito-web-assistente-ai-e-servizi-wholesale-su-misura/",
+          "title": "FiberCop rinnova il sito web: assistente AI e servizi wholesale su misura",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/fibercop-rinnova-il-sito-web-assistente-ai-e-servizi-wholesale-su-misura/",
+          "published_at": "2026-12-21T10:45:45Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/ecovadis-sustainability-rating-fastweb-medaglia-di-platino/",
+          "title": "EcoVadis Sustainability Rating, Fastweb medaglia di Platino",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/ecovadis-sustainability-rating-fastweb-medaglia-di-platino/",
+          "published_at": "2026-12-21T10:36:45Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/il-futuro-del-mobile-si-gioca-sulla-liberta-di-essere-differenti/",
+          "title": "Il futuro del mobile si gioca sulla libertà di essere differenti",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/il-futuro-del-mobile-si-gioca-sulla-liberta-di-essere-differenti/",
+          "published_at": "2026-12-21T10:05:03Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/spaceconomy/spazio-litalia-al-bivio-partner-strategico-o-semplice-fornitore-delleuropa/",
+          "title": "Spazio, l’Italia al bivio: partner strategico o semplice fornitore dell’Europa?",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/spaceconomy/spazio-litalia-al-bivio-partner-strategico-o-semplice-fornitore-delleuropa/",
+          "published_at": "2026-12-21T09:50:04Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/bigotti-non-solo-consolidamento-la-sostenibilita-passa-anche-dalle-alleanze-non-solo-dal-consolidamento/",
+          "title": "Bigotti: “Non solo consolidamento, la sostenibilità passa anche dalle alleanze”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/bigotti-non-solo-consolidamento-la-sostenibilita-passa-anche-dalle-alleanze-non-solo-dal-consolidamento/",
+          "published_at": "2026-12-21T09:38:59Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/tim-business-premium-100-giga-5g-minuti-illimitati/",
+          "title": "TIM Business Premium+ per Partite IVA e PMI: 100 Giga in 5G Ultra fino a 2 Gbps e minuti illimitati a 9,99 euro al mese",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/tim-business-premium-100-giga-5g-minuti-illimitati/",
+          "published_at": "2026-12-21T06:41:00Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/legittima-la-nomina-di-artizzu-alla-tgr-sardegna/",
+          "title": "Legittima la nomina di Artizzu alla Tgr Sardegna",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/legittima-la-nomina-di-artizzu-alla-tgr-sardegna/",
+          "published_at": "2026-12-20T15:52:24Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
           "dedupe_id": "https://www.giornalistitalia.it/adnkronos-36a-edizione-del-libro-dei-fatti/",
           "title": "Adnkronos: 36ª edizione del Libro dei Fatti",
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/adnkronos-36a-edizione-del-libro-dei-fatti/",
           "published_at": "2026-12-19T21:35:44Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -23,7 +123,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/arrestato-il-giornalista-francesco-piccolo/",
           "published_at": "2026-12-19T20:36:19Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -33,7 +133,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/giornalista-abusivo-condannato-a-4-mesi-di-carcere-2/",
           "published_at": "2026-12-18T18:06:16Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -43,7 +143,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/digital-economy/anitec-assinform-22-nuovi-ingressi-piu-forte-la-rappresentanza-dellindustria-digitale/",
           "published_at": "2026-12-18T14:44:49Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -53,7 +153,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/esami-giornalisti-domande-entro-il-9-febbraio/",
           "published_at": "2026-12-18T14:32:31Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -143,7 +243,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/michl-ebner-direttore-del-quotidiano-ladige/",
           "published_at": "2026-12-17T16:29:26Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -213,7 +313,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/melograno-area-grecanica-e-nero-tardivo-di-palizzi/",
           "published_at": "2026-12-17T09:48:33Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -253,7 +353,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/diffamarono-berlusconi-ranucci-e-rai-condannati/",
           "published_at": "2026-12-16T22:01:51Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -313,7 +413,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-terranuova-bracciolini-cerca-giornalista/",
           "published_at": "2026-12-16T10:54:01Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -373,7 +473,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/corsini-lia-e-unopportunita-ma-va-governata/",
           "published_at": "2026-12-15T18:26:14Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -383,7 +483,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/giuseppe-scopelliti-la-dignita-e-il-senso-dello-stato/",
           "published_at": "2026-12-15T17:37:02Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -493,7 +593,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/cibotoday-e-slow-food-insieme-per-il-buono/",
           "published_at": "2026-12-14T19:37:30Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -593,7 +693,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/mestieri-della-tv-il-talento-resta-protagonista/",
           "published_at": "2026-12-13T19:17:10Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2529,7 +2629,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-terranuova-bracciolini-cerca-giornalista/",
           "published_at": "2026-12-16T10:54:01Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2580,7 +2680,7 @@
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/18/concorso-nazionale-di-narrativa-gli-insegnanti-raccontano-storie-di-legami-di-sfide-e-di-voli-edizione-2027/",
           "published_at": "2026-12-18T14:54:13Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2746,6 +2846,16 @@
       "name": "PNRR — Orientatrice / Esperto esterno",
       "items": [
         {
+          "dedupe_id": "https://www.liceoterracina.edu.it/pagine/bando-di-selezione-per-n-20-beneficiari-per-il-progetto-ka1-erasmus-plus-vet-2026-1-it01-ka121-vet-000438967",
+          "title": "Bando di selezione per n. 20 beneficiari per il progetto KA1 Erasmus Plus VET 2026-1-IT01-KA121-VET-000438967",
+          "source": "Liceo Leonardo da Vinci — Terracina (ultime news)",
+          "url": "https://www.liceoterracina.edu.it/pagine/bando-di-selezione-per-n-20-beneficiari-per-il-progetto-ka1-erasmus-plus-vet-2026-1-it01-ka121-vet-000438967",
+          "published_at": "2026-12-21T00:00:00Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
+          "search_id": "pnrr_orientamento",
+          "search_name": "PNRR — Orientatrice / Esperto esterno"
+        },
+        {
           "dedupe_id": "https://www.liceoterracina.edu.it/pagine/formazione-tutor-ds-neoassunti-2627-ris",
           "title": "Formazione Tutor Ds neoassunti 26/27 (ris.)",
           "source": "Liceo Leonardo da Vinci — Terracina (ultime news)",
@@ -2761,7 +2871,7 @@
           "source": "Liceo Leonardo da Vinci — Terracina (ultime news)",
           "url": "https://www.liceoterracina.edu.it/pagine/avviso-n-1326-27-alla-comunit-scolastica-",
           "published_at": "2026-12-04T00:00:00Z",
-          "last_seen_at": "2026-12-20T11:26:02Z",
+          "last_seen_at": "2026-12-21T13:52:51Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2846,7 +2956,7 @@
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "Liceo Leonardo da Vinci — Terracina (ultime news)",
       "status": "ok",
-      "item_count": 1,
+      "item_count": 2,
       "error_detail": null
     },
     {
@@ -2974,7 +3084,7 @@
       "search_name": "Comunicazione e uffici stampa",
       "source_label": "Giornalisti Italia",
       "status": "ok",
-      "item_count": 14,
+      "item_count": 13,
       "error_detail": null
     },
     {
