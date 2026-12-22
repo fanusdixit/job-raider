@@ -1,12 +1,142 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T13:52:51Z",
+  "generated_at": "2026-12-22T13:14:34Z",
   "tool_version": "0.1.0",
   "searches": [
     {
       "id": "comunicazione",
       "name": "Comunicazione e uffici stampa",
       "items": [
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/digitale-lai-accelera-il-mercato-italiano-la-sfida-e-il-dopo-pnrr/",
+          "title": "Digitale, l’AI accelera il mercato italiano. La sfida è il dopo Pnrr",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/digitale-lai-accelera-il-mercato-italiano-la-sfida-e-il-dopo-pnrr/",
+          "published_at": "2026-12-22T12:33:32Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/spaceconomy/space-economy-il-2027-sia-lanno-della-svolta-industriale-italiana/",
+          "title": "Space economy, il 2027 sia l’anno della svolta industriale italiana",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/spaceconomy/space-economy-il-2027-sia-lanno-della-svolta-industriale-italiana/",
+          "published_at": "2026-12-22T11:20:33Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/un-anno-senza-franco-calabro-la-corda-resta/",
+          "title": "Un anno senza Franco Calabrò: la corda resta",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/un-anno-senza-franco-calabro-la-corda-resta/",
+          "published_at": "2026-12-22T11:01:00Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/internet-traffico-dei-bot-a-94-cresce-la-sicurezza-delle-reti/",
+          "title": "Internet, traffico dei bot a +94%. Cresce la sicurezza delle reti",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/internet-traffico-dei-bot-a-94-cresce-la-sicurezza-delle-reti/",
+          "published_at": "2026-12-22T10:43:36Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/boldyn-networks-investe-nello-sport-partnership-con-pallacanestro-cantu/",
+          "title": "Boldyn Networks investe nello sport: partnership con Pallacanestro Cantù",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/boldyn-networks-investe-nello-sport-partnership-con-pallacanestro-cantu/",
+          "published_at": "2026-12-22T10:42:04Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/windtre-il-5g-standalone-ridisegna-il-ruolo-delle-reti-sicurezza-resilienza-e-qualita-del-servizio/",
+          "title": "WINDTRE, il 5G Standalone ridisegna il ruolo delle reti: sicurezza, resilienza e qualità del servizio",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/windtre-il-5g-standalone-ridisegna-il-ruolo-delle-reti-sicurezza-resilienza-e-qualita-del-servizio/",
+          "published_at": "2026-12-22T10:03:04Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/data-center-mix-estende-il-peering-al-nuovo-campus-di-vaultica-a-settimo-milanese/",
+          "title": "Data center, MIX estende il peering al nuovo campus di Vaultica a Settimo Milanese",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/data-center-mix-estende-il-peering-al-nuovo-campus-di-vaultica-a-settimo-milanese/",
+          "published_at": "2026-12-22T09:12:24Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/data-center/data-center-ericsson-accelera-sulle-soluzioni-per-infrastrutture-cloud-e-ai/",
+          "title": "Data center, Ericsson accelera sulle soluzioni per infrastrutture cloud e AI",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/data-center/data-center-ericsson-accelera-sulle-soluzioni-per-infrastrutture-cloud-e-ai/",
+          "published_at": "2026-12-22T09:06:44Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/motta-con-lai-piu-efficienza-nei-processi-condivisi-tra-operatori-e-gestori-di-rete/",
+          "title": "Motta: “Con l’AI più efficienza nei processi condivisi tra operatori e gestori di rete”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/motta-con-lai-piu-efficienza-nei-processi-condivisi-tra-operatori-e-gestori-di-rete/",
+          "published_at": "2026-12-22T09:01:44Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/celentano-ai-leva-per-migliorare-i-margini-nella-realizzazione-e-manutenzione-delle-reti/",
+          "title": "Celentano: “AI leva per migliorare i margini nella realizzazione e manutenzione delle reti”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/celentano-ai-leva-per-migliorare-i-margini-nella-realizzazione-e-manutenzione-delle-reti/",
+          "published_at": "2026-12-22T08:00:00Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/pa-digitale/sovranita-digitale-il-modello-csi-piemonte-per-ridurre-il-lock-in-nella-pa/",
+          "title": "Sovranità digitale, il modello CSI Piemonte per ridurre il lock-in nella PA",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/pa-digitale/sovranita-digitale-il-modello-csi-piemonte-per-ridurre-il-lock-in-nella-pa/",
+          "published_at": "2026-12-22T07:00:00Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/leonardis-cede-il-tirreno-a-stefano-nesti/",
+          "title": "Leonardis cede il Tirreno a Stefano Nesti",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/leonardis-cede-il-tirreno-a-stefano-nesti/",
+          "published_at": "2026-12-21T21:32:19Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/il-mattino-di-padova-nel-mirino-dei-vandali/",
+          "title": "Il Mattino di Padova nel mirino dei vandali",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/il-mattino-di-padova-nel-mirino-dei-vandali/",
+          "published_at": "2026-12-21T16:17:19Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
         {
           "dedupe_id": "https://www.corrierecomunicazioni.it/telco/tlc-accordo-da-2035-miliardi-per-sfr-il-consolidamento-francese-banco-di-prova-per-leuropa/",
           "title": "Tlc, accordo da 20,35 miliardi per Sfr: il consolidamento francese banco di prova per l’Europa",
@@ -103,7 +233,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/legittima-la-nomina-di-artizzu-alla-tgr-sardegna/",
           "published_at": "2026-12-20T15:52:24Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -113,7 +243,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/adnkronos-36a-edizione-del-libro-dei-fatti/",
           "published_at": "2026-12-19T21:35:44Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -123,7 +253,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/arrestato-il-giornalista-francesco-piccolo/",
           "published_at": "2026-12-19T20:36:19Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -133,7 +263,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/giornalista-abusivo-condannato-a-4-mesi-di-carcere-2/",
           "published_at": "2026-12-18T18:06:16Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -153,7 +283,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/esami-giornalisti-domande-entro-il-9-febbraio/",
           "published_at": "2026-12-18T14:32:31Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -243,7 +373,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/michl-ebner-direttore-del-quotidiano-ladige/",
           "published_at": "2026-12-17T16:29:26Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -313,7 +443,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/melograno-area-grecanica-e-nero-tardivo-di-palizzi/",
           "published_at": "2026-12-17T09:48:33Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -353,7 +483,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/diffamarono-berlusconi-ranucci-e-rai-condannati/",
           "published_at": "2026-12-16T22:01:51Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -413,7 +543,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-terranuova-bracciolini-cerca-giornalista/",
           "published_at": "2026-12-16T10:54:01Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -473,7 +603,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/corsini-lia-e-unopportunita-ma-va-governata/",
           "published_at": "2026-12-15T18:26:14Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -483,7 +613,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/giuseppe-scopelliti-la-dignita-e-il-senso-dello-stato/",
           "published_at": "2026-12-15T17:37:02Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2596,26 +2726,6 @@
           "last_seen_at": "2026-11-22T13:49:33Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.giornalistitalia.it/romania-gaspare-borsellino-console-onorario/",
-          "title": "Gaspare Borsellino Console Onorario della Romania",
-          "source": "Giornalisti Italia",
-          "url": "https://www.giornalistitalia.it/romania-gaspare-borsellino-console-onorario/",
-          "published_at": "2026-11-14T03:00:01Z",
-          "last_seen_at": "2026-11-21T13:56:29Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.giornalistitalia.it/michl-ebner-nuovo-direttore-di-dolomiten/",
-          "title": "Michl Ebner nuovo direttore di Dolomiten",
-          "source": "Giornalisti Italia",
-          "url": "https://www.giornalistitalia.it/michl-ebner-nuovo-direttore-di-dolomiten/",
-          "published_at": "2026-11-13T21:49:00Z",
-          "last_seen_at": "2026-11-21T13:56:29Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
         }
       ]
     },
@@ -2629,7 +2739,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-terranuova-bracciolini-cerca-giornalista/",
           "published_at": "2026-12-16T10:54:01Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2675,12 +2785,22 @@
       "name": "Concorsi PA — Lazio e Campania",
       "items": [
         {
+          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/21/giornata-nazionale-del-made-in-italy-2027-ii-edizione-bando-di-concorso-nazionale-il-mio-territorio-radici-deccellenza-per-il-futuro-del-made-in-italy/",
+          "title": "Giornata nazionale del made in Italy 2027 – II edizione – Bando di concorso nazionale “Il mio territorio: radici d’eccellenza per il futuro del Made in Italy – Tra identità, tradizione e innovazione”",
+          "source": "USR Lazio",
+          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/21/giornata-nazionale-del-made-in-italy-2027-ii-edizione-bando-di-concorso-nazionale-il-mio-territorio-radici-deccellenza-per-il-futuro-del-made-in-italy/",
+          "published_at": "2026-12-21T15:11:18Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "concorsi_pa",
+          "search_name": "Concorsi PA — Lazio e Campania"
+        },
+        {
           "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/18/concorso-nazionale-di-narrativa-gli-insegnanti-raccontano-storie-di-legami-di-sfide-e-di-voli-edizione-2027/",
           "title": "Concorso Nazionale Di Narrativa “Gli Insegnanti Raccontano:  Storie Di Legami, Di Sfide E Di Voli” – Edizione 2027",
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/18/concorso-nazionale-di-narrativa-gli-insegnanti-raccontano-storie-di-legami-di-sfide-e-di-voli-edizione-2027/",
           "published_at": "2026-12-18T14:54:13Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2846,12 +2966,22 @@
       "name": "PNRR — Orientatrice / Esperto esterno",
       "items": [
         {
+          "dedupe_id": "https://www.icdonati.edu.it/2026/12/22/avviso-pubblico-di-selezione-per-il-reclutamento-di-personale-ata/",
+          "title": "Avviso Pubblico di Selezione Per il Reclutamento di Personale ATA",
+          "source": "IC Donati (Roma)",
+          "url": "https://www.icdonati.edu.it/2026/12/22/avviso-pubblico-di-selezione-per-il-reclutamento-di-personale-ata/",
+          "published_at": "2026-12-22T09:01:52Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
+          "search_id": "pnrr_orientamento",
+          "search_name": "PNRR — Orientatrice / Esperto esterno"
+        },
+        {
           "dedupe_id": "https://www.liceoterracina.edu.it/pagine/bando-di-selezione-per-n-20-beneficiari-per-il-progetto-ka1-erasmus-plus-vet-2026-1-it01-ka121-vet-000438967",
           "title": "Bando di selezione per n. 20 beneficiari per il progetto KA1 Erasmus Plus VET 2026-1-IT01-KA121-VET-000438967",
           "source": "Liceo Leonardo da Vinci — Terracina (ultime news)",
           "url": "https://www.liceoterracina.edu.it/pagine/bando-di-selezione-per-n-20-beneficiari-per-il-progetto-ka1-erasmus-plus-vet-2026-1-it01-ka121-vet-000438967",
           "published_at": "2026-12-21T00:00:00Z",
-          "last_seen_at": "2026-12-21T13:52:51Z",
+          "last_seen_at": "2026-12-22T13:14:34Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2948,7 +3078,7 @@
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "IC Donati (Roma)",
       "status": "ok",
-      "item_count": 0,
+      "item_count": 1,
       "error_detail": null
     },
     {
@@ -2956,7 +3086,7 @@
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "Liceo Leonardo da Vinci — Terracina (ultime news)",
       "status": "ok",
-      "item_count": 2,
+      "item_count": 1,
       "error_detail": null
     },
     {
@@ -3035,9 +3165,9 @@
       "search_id": "pnrr_orientamento",
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "IC Largo San Pio V (Roma)",
-      "status": "ok",
+      "status": "error",
       "item_count": 0,
-      "error_detail": null
+      "error_detail": "robots.txt disallows fetch"
     },
     {
       "search_id": "pnrr_orientamento",
@@ -3076,7 +3206,7 @@
       "search_name": "Concorsi PA — Lazio e Campania",
       "source_label": "USR Lazio",
       "status": "ok",
-      "item_count": 1,
+      "item_count": 2,
       "error_detail": null
     },
     {
@@ -3084,7 +3214,7 @@
       "search_name": "Comunicazione e uffici stampa",
       "source_label": "Giornalisti Italia",
       "status": "ok",
-      "item_count": 13,
+      "item_count": 14,
       "error_detail": null
     },
     {
