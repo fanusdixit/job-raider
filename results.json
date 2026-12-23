@@ -1,12 +1,122 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:14:34Z",
+  "generated_at": "2026-12-23T12:55:22Z",
   "tool_version": "0.1.0",
   "searches": [
     {
       "id": "comunicazione",
       "name": "Comunicazione e uffici stampa",
       "items": [
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/agcom-da-il-via-libera-ai-listini-fibercop-fino-al-2029-aumenti-vincolati-alla-qualita/",
+          "title": "Agcom dà il via libera ai listini Fibercop fino al 2029. Aumenti vincolati alla qualità",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/agcom-da-il-via-libera-ai-listini-fibercop-fino-al-2029-aumenti-vincolati-alla-qualita/",
+          "published_at": "2026-12-23T11:16:23Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/gigafactory-ai-tim-poste-verso-il-ritiro-a-rischio-la-candidatura-italiana-al-progetto-ue/",
+          "title": "Gigafactory AI, Tim-Poste verso il ritiro: a rischio la candidatura italiana al progetto UE",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/gigafactory-ai-tim-poste-verso-il-ritiro-a-rischio-la-candidatura-italiana-al-progetto-ue/",
+          "published_at": "2026-12-23T11:09:31Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/ai-sovrana-almaviva-accelera-con-velvet2-quattro-modelli-per-la-sfida-agentica/",
+          "title": "AI sovrana, Almaviva accelera con Velvet2: quattro modelli per la sfida agentica",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/ai-sovrana-almaviva-accelera-con-velvet2-quattro-modelli-per-la-sfida-agentica/",
+          "published_at": "2026-12-23T09:52:24Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/sparkle-via-libera-dagli-usa-alla-cessione-si-sblocca-il-dossier-mef-retelit/",
+          "title": "Sparkle, disco verde dagli Usa alla cessione. Si sblocca il dossier Mef-Retelit",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/sparkle-via-libera-dagli-usa-alla-cessione-si-sblocca-il-dossier-mef-retelit/",
+          "published_at": "2026-12-23T09:40:27Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/fibra-ottica-dai-borghi-allo-spazio-viaggio-nellitalia-che-innova/",
+          "title": "Fibra ottica, dai borghi allo spazio: viaggio nell’Italia che innova",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/fibra-ottica-dai-borghi-allo-spazio-viaggio-nellitalia-che-innova/",
+          "published_at": "2026-12-23T09:28:38Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/hanssen-senza-certezze-sul-rinnovo-delle-frequenze-difficile-sbloccare-gli-investimenti/",
+          "title": "Hanssen: “Senza certezze sul rinnovo delle frequenze difficile sbloccare gli investimenti”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/hanssen-senza-certezze-sul-rinnovo-delle-frequenze-difficile-sbloccare-gli-investimenti/",
+          "published_at": "2026-12-23T09:17:20Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/quando-il-natale-ci-porta-in-quota-come-le-infrastrutture-di-inwit-sostengono-la-domanda-di-connettivita-nei-luoghi-delle-vacanze/",
+          "title": "Quando il Natale ci porta in quota: come le infrastrutture di INWIT sostengono la domanda di connettività nei luoghi delle vacanze",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/quando-il-natale-ci-porta-in-quota-come-le-infrastrutture-di-inwit-sostengono-la-domanda-di-connettivita-nei-luoghi-delle-vacanze/",
+          "published_at": "2026-12-23T09:01:26Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/space-economy/herabit-e-telespazio-insieme-per-la-connettivita-satellitare/",
+          "title": "HERABIT e Telespazio insieme per la connettività satellitare",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/space-economy/herabit-e-telespazio-insieme-per-la-connettivita-satellitare/",
+          "published_at": "2026-12-23T09:00:00Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/telco-lai-open-source-accelera-piu-autonomia-tecnologica-per-gli-operatori/",
+          "title": "Telco, l’AI open source accelera: più autonomia tecnologica per gli operatori",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/telco-lai-open-source-accelera-piu-autonomia-tecnologica-per-gli-operatori/",
+          "published_at": "2026-12-23T08:44:26Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/quantum-computing-mercato-fino-a-5-miliardi-nel-2030-scatta-la-corsa-al-quantum-safe/",
+          "title": "Quantum computing, mercato fino a 5 miliardi nel 2030: scatta la corsa al quantum-safe",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/quantum-computing-mercato-fino-a-5-miliardi-nel-2030-scatta-la-corsa-al-quantum-safe/",
+          "published_at": "2026-12-23T08:00:00Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/il-grande-imbroglio-dellalgoritmo/",
+          "title": "Il grande imbroglio dell’algoritmo",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/il-grande-imbroglio-dellalgoritmo/",
+          "published_at": "2026-12-22T16:38:47Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
         {
           "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/digitale-lai-accelera-il-mercato-italiano-la-sfida-e-il-dopo-pnrr/",
           "title": "Digitale, l’AI accelera il mercato italiano. La sfida è il dopo Pnrr",
@@ -33,7 +143,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/un-anno-senza-franco-calabro-la-corda-resta/",
           "published_at": "2026-12-22T11:01:00Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -123,7 +233,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/leonardis-cede-il-tirreno-a-stefano-nesti/",
           "published_at": "2026-12-21T21:32:19Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -133,7 +243,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/il-mattino-di-padova-nel-mirino-dei-vandali/",
           "published_at": "2026-12-21T16:17:19Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -233,7 +343,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/legittima-la-nomina-di-artizzu-alla-tgr-sardegna/",
           "published_at": "2026-12-20T15:52:24Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -243,7 +353,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/adnkronos-36a-edizione-del-libro-dei-fatti/",
           "published_at": "2026-12-19T21:35:44Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -253,7 +363,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/arrestato-il-giornalista-francesco-piccolo/",
           "published_at": "2026-12-19T20:36:19Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -263,7 +373,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/giornalista-abusivo-condannato-a-4-mesi-di-carcere-2/",
           "published_at": "2026-12-18T18:06:16Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -283,7 +393,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/esami-giornalisti-domande-entro-il-9-febbraio/",
           "published_at": "2026-12-18T14:32:31Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -373,7 +483,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/michl-ebner-direttore-del-quotidiano-ladige/",
           "published_at": "2026-12-17T16:29:26Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -443,7 +553,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/melograno-area-grecanica-e-nero-tardivo-di-palizzi/",
           "published_at": "2026-12-17T09:48:33Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -483,7 +593,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/diffamarono-berlusconi-ranucci-e-rai-condannati/",
           "published_at": "2026-12-16T22:01:51Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -543,7 +653,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-terranuova-bracciolini-cerca-giornalista/",
           "published_at": "2026-12-16T10:54:01Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -603,7 +713,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/corsini-lia-e-unopportunita-ma-va-governata/",
           "published_at": "2026-12-15T18:26:14Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2508,112 +2618,12 @@
           "search_name": "Comunicazione e uffici stampa"
         },
         {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/spaceconomy/iceye-avio-la-guerra-dei-minuti-chi-controlla-i-dati-mentre-litalia-prepara-i-razzi/",
-          "title": "Iceye-Avio, la guerra dei minuti: chi controlla i dati mentre l’Italia prepara i razzi?",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/spaceconomy/iceye-avio-la-guerra-dei-minuti-chi-controlla-i-dati-mentre-litalia-prepara-i-razzi/",
-          "published_at": "2026-11-20T12:27:51Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/banda-ultralarga/fibra-ottica-fibercop-porta-a-torino-la-tecnologia-hfc/",
-          "title": "Fibra ottica, FiberCop porta a Torino la tecnologia Hfc",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/banda-ultralarga/fibra-ottica-fibercop-porta-a-torino-la-tecnologia-hfc/",
-          "published_at": "2026-11-20T11:42:12Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/spaceconomy/smartphone-via-satellite-per-leuropa-la-sfida-e-farne-un-mercato/",
-          "title": "Smartphone via satellite, per l’Europa la sfida è farne un mercato",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/spaceconomy/smartphone-via-satellite-per-leuropa-la-sfida-e-farne-un-mercato/",
-          "published_at": "2026-11-20T09:36:34Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/mazzitelli-open-fiber-lai-cambia-internet-servono-infrastrutture-piu-potenti-e-nuovi-modelli-di-business/",
-          "title": "Mazzitelli, Open Fiber: “L’AI cambia Internet. Servono infrastrutture più potenti e nuovi modelli di business”",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/mazzitelli-open-fiber-lai-cambia-internet-servono-infrastrutture-piu-potenti-e-nuovi-modelli-di-business/",
-          "published_at": "2026-11-20T09:06:26Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/sovranita-digitale-lue-accelera-297-milioni-per-le-tecnologie-strategiche-e-33-miliardi-sui-chip/",
-          "title": "Chip e AI, l’Europa cerca spazio nella filiera globale",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/sovranita-digitale-lue-accelera-297-milioni-per-le-tecnologie-strategiche-e-33-miliardi-sui-chip/",
-          "published_at": "2026-11-20T08:47:57Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/space-e-blue-economy-un-motore-da-463-miliardi-per-litalia-digitale-e-infrastrutture-al-centro/",
-          "title": "Space e Blue Economy, un motore da 46,3 miliardi per l’Italia: digitale e infrastrutture al centro",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/space-e-blue-economy-un-motore-da-463-miliardi-per-litalia-digitale-e-infrastrutture-al-centro/",
-          "published_at": "2026-11-20T08:37:58Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/digital-networks-act-fibra-spettro-e-nuove-regole-ue/",
-          "title": "Capacità di calcolo per l’AI, la scommessa delle telco è venderla insieme alla connettività",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/digital-networks-act-fibra-spettro-e-nuove-regole-ue/",
-          "published_at": "2026-11-20T08:00:00Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/offerta-disney-plus-24-novembre-2-mesi-promo-piani-mensili/",
-          "title": "Offerta Disney+ valida fino al 24 novembre 2026: 2 mesi di abbonamento in promozione su tutti i piani mensili per nuovi ed ex iscritti",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/offerta-disney-plus-24-novembre-2-mesi-promo-piani-mensili/",
-          "published_at": "2026-11-20T07:01:00Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/comunicazioni-lunari-nuovo-sito-in-spagna-grazie-alla-partnership-di-esa-ksat-e-inta/",
-          "title": "Comunicazioni lunari, nuovo sito in Spagna grazie alla partnership di Esa, Ksat e Inta",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/comunicazioni-lunari-nuovo-sito-in-spagna-grazie-alla-partnership-di-esa-ksat-e-inta/",
-          "published_at": "2026-11-20T07:00:00Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
           "dedupe_id": "https://www.giornalistitalia.it/addio-al-giornalista-corrado-augias/",
           "title": "Addio al giornalista Corrado Augias",
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-al-giornalista-corrado-augias/",
           "published_at": "2026-11-19T19:12:38Z",
           "last_seen_at": "2026-11-26T16:04:30Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/connettivita-potenziata-per-ai-e-cloud-tecnologia-nokia-nel-nuovo-corridoio-europa-africa/",
-          "title": "Connettività potenziata per Ai e cloud, tecnologia Nokia nel nuovo corridoio Europa-Africa",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/connettivita-potenziata-per-ai-e-cloud-tecnologia-nokia-nel-nuovo-corridoio-europa-africa/",
-          "published_at": "2026-11-19T12:31:20Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2716,16 +2726,6 @@
           "last_seen_at": "2026-11-23T16:55:05Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.giornalistitalia.it/cosa-resta-dellumano-accanto-alla-tecnica-e-allia/",
-          "title": "Cosa resta dell’umano accanto alla tecnica e all’IA?",
-          "source": "Giornalisti Italia",
-          "url": "https://www.giornalistitalia.it/cosa-resta-dellumano-accanto-alla-tecnica-e-allia/",
-          "published_at": "2026-11-14T22:21:04Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
         }
       ]
     },
@@ -2739,7 +2739,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-terranuova-bracciolini-cerca-giornalista/",
           "published_at": "2026-12-16T10:54:01Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2785,12 +2785,32 @@
       "name": "Concorsi PA — Lazio e Campania",
       "items": [
         {
+          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/23/a-s-2026-2027-x-edizione-del-progetto-concorso-diffusione-della-cultura-della-legalita-e-promozione-del-merito/",
+          "title": "A.S. 2026/2027 – X^ edizione del Progetto – Concorso. “Diffusione della cultura della legalità e promozione del merito”",
+          "source": "USR Lazio",
+          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/23/a-s-2026-2027-x-edizione-del-progetto-concorso-diffusione-della-cultura-della-legalita-e-promozione-del-merito/",
+          "published_at": "2026-12-23T11:09:43Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "concorsi_pa",
+          "search_name": "Concorsi PA — Lazio e Campania"
+        },
+        {
+          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/23/celebrazioni-per-il-70-anniversario-della-firma-dei-trattati-di-roma-1957-2027-concorso-nazionale-europa-tutta-unaltra-storia-racconta-leuropa-da-unaltra/",
+          "title": "Celebrazioni per il 70° anniversario della firma dei Trattati di Roma (1957-2027) Concorso nazionale “Europa, tutta un’altra storia – racconta l’Europa da un’altra prospettiva, la tua” – A.S. 2026/2027",
+          "source": "USR Lazio",
+          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/23/celebrazioni-per-il-70-anniversario-della-firma-dei-trattati-di-roma-1957-2027-concorso-nazionale-europa-tutta-unaltra-storia-racconta-leuropa-da-unaltra/",
+          "published_at": "2026-12-23T08:25:06Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
+          "search_id": "concorsi_pa",
+          "search_name": "Concorsi PA — Lazio e Campania"
+        },
+        {
           "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/12/21/giornata-nazionale-del-made-in-italy-2027-ii-edizione-bando-di-concorso-nazionale-il-mio-territorio-radici-deccellenza-per-il-futuro-del-made-in-italy/",
           "title": "Giornata nazionale del made in Italy 2027 – II edizione – Bando di concorso nazionale “Il mio territorio: radici d’eccellenza per il futuro del Made in Italy – Tra identità, tradizione e innovazione”",
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/21/giornata-nazionale-del-made-in-italy-2027-ii-edizione-bando-di-concorso-nazionale-il-mio-territorio-radici-deccellenza-per-il-futuro-del-made-in-italy/",
           "published_at": "2026-12-21T15:11:18Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2933,26 +2953,6 @@
           "last_seen_at": "2026-11-24T16:45:17Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
-        },
-        {
-          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/11/19/rilevazione-dati-e-informazioni-su-misure-di-trasparenza-e-anticorruzione-sollecito-compilazione-form-2/",
-          "title": "Rilevazione dati e informazioni su misure di trasparenza e anticorruzione. Sollecito compilazione form",
-          "source": "USR Lazio",
-          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/11/19/rilevazione-dati-e-informazioni-su-misure-di-trasparenza-e-anticorruzione-sollecito-compilazione-form-2/",
-          "published_at": "2026-11-19T14:12:37Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "concorsi_pa",
-          "search_name": "Concorsi PA — Lazio e Campania"
-        },
-        {
-          "dedupe_id": "https://www.ufficioscolasticoregionalelazio.it/2026/11/18/assemblee-sindacali-anp-lazio/",
-          "title": "Assemblee sindacali ANP Lazio",
-          "source": "USR Lazio",
-          "url": "https://www.ufficioscolasticoregionalelazio.it/2026/11/18/assemblee-sindacali-anp-lazio/",
-          "published_at": "2026-11-18T09:16:03Z",
-          "last_seen_at": "2026-11-22T13:49:33Z",
-          "search_id": "concorsi_pa",
-          "search_name": "Concorsi PA — Lazio e Campania"
         }
       ]
     },
@@ -2971,7 +2971,7 @@
           "source": "IC Donati (Roma)",
           "url": "https://www.icdonati.edu.it/2026/12/22/avviso-pubblico-di-selezione-per-il-reclutamento-di-personale-ata/",
           "published_at": "2026-12-22T09:01:52Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2981,7 +2981,7 @@
           "source": "Liceo Leonardo da Vinci — Terracina (ultime news)",
           "url": "https://www.liceoterracina.edu.it/pagine/bando-di-selezione-per-n-20-beneficiari-per-il-progetto-ka1-erasmus-plus-vet-2026-1-it01-ka121-vet-000438967",
           "published_at": "2026-12-21T00:00:00Z",
-          "last_seen_at": "2026-12-22T13:14:34Z",
+          "last_seen_at": "2026-12-23T12:55:22Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -3117,9 +3117,9 @@
       "search_id": "pnrr_orientamento",
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "Liceo Montale (Roma)",
-      "status": "ok",
+      "status": "error",
       "item_count": 0,
-      "error_detail": null
+      "error_detail": "robots.txt disallows fetch"
     },
     {
       "search_id": "pnrr_orientamento",
@@ -3206,7 +3206,7 @@
       "search_name": "Concorsi PA — Lazio e Campania",
       "source_label": "USR Lazio",
       "status": "ok",
-      "item_count": 2,
+      "item_count": 3,
       "error_detail": null
     },
     {
