@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:24:19Z",
+  "generated_at": "2026-12-28T15:11:22Z",
   "tool_version": "0.1.0",
   "searches": [
     {
@@ -8,12 +8,112 @@
       "name": "Comunicazione e uffici stampa",
       "items": [
         {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/itu-lagenda-2027-reti-resilienti-e-due-miliardi-di-persone-da-connettere/",
+          "title": "Itu, l’agenda 2027: reti resilienti e due miliardi di persone da connettere",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/itu-lagenda-2027-reti-resilienti-e-due-miliardi-di-persone-da-connettere/",
+          "published_at": "2026-12-28T14:03:29Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/space-economy/avio-lancia-sei-satelliti-iride-con-vega-c-si-rafforza-la-costellazione-italiana/",
+          "title": "Spazio, Avio lancia con Vega C i primi sei satelliti radar di Iride",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/space-economy/avio-lancia-sei-satelliti-iride-con-vega-c-si-rafforza-la-costellazione-italiana/",
+          "published_at": "2026-12-28T12:43:22Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/gsma-john-williams-e-il-nuovo-chief-marketing-officer/",
+          "title": "Gsma, John Williams è il nuovo chief marketing officer",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/gsma-john-williams-e-il-nuovo-chief-marketing-officer/",
+          "published_at": "2026-12-28T12:11:02Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/abbi-cura-format-sulla-relazione-medico-paziente/",
+          "title": "Abbi Cura: format sulla relazione medico – paziente",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/abbi-cura-format-sulla-relazione-medico-paziente/",
+          "published_at": "2026-12-28T11:32:23Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/fibra-ottica-prysmian-rileva-il-business-di-tkh-operazione-da-225-milioni/",
+          "title": "Fibra ottica, Prysmian rileva il business di Tkh: operazione da 225 milioni",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/fibra-ottica-prysmian-rileva-il-business-di-tkh-operazione-da-225-milioni/",
+          "published_at": "2026-12-28T11:19:23Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/disney-plus-prezzi-piani-offerta-sei-mesi/",
+          "title": "Disney+ aggiorna i prezzi degli abbonamenti: tre piani da 5,99 euro al mese con l’offerta semestrale",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/disney-plus-prezzi-piani-offerta-sei-mesi/",
+          "published_at": "2026-12-28T11:16:54Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/telco-e-ai-bazzana-laccesso-ai-dati-e-il-vero-ostacolo-allindustrializzazione/",
+          "title": "Telco e AI, Bazzana: “L’accesso ai dati è il vero ostacolo all’industrializzazione”",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/telco-e-ai-bazzana-laccesso-ai-dati-e-il-vero-ostacolo-allindustrializzazione/",
+          "published_at": "2026-12-28T10:52:28Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/open-fiber-traffico-internet-in-crescita-del-67-aumentano-i-consumi-di-video-e-cloud/",
+          "title": "Open Fiber, traffico Internet in crescita del 67%: aumentano i consumi di video e cloud",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/open-fiber-traffico-internet-in-crescita-del-67-aumentano-i-consumi-di-video-e-cloud/",
+          "published_at": "2026-12-28T10:35:35Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/fibercop-il-2026-della-crescita-accelera-la-fibra-completati-i-progetti-pnrr-e-nuovi-investimenti-nellinnovazione/",
+          "title": "FiberCop, il 2026 della crescita: accelera la fibra, completati i progetti Pnrr e nuovi investimenti nell’innovazione",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/telco/fibercop-il-2026-della-crescita-accelera-la-fibra-completati-i-progetti-pnrr-e-nuovi-investimenti-nellinnovazione/",
+          "published_at": "2026-12-28T10:01:13Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
+          "dedupe_id": "https://www.giornalistitalia.it/concorso-per-addetto-stampa-anche-non-giornalista/",
+          "title": "Concorso per addetto stampa anche non giornalista",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/concorso-per-addetto-stampa-anche-non-giornalista/",
+          "published_at": "2026-12-27T18:29:55Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione",
+          "search_name": "Comunicazione e uffici stampa"
+        },
+        {
           "dedupe_id": "https://www.giornalistitalia.it/comune-di-palermo-cerca-2-giornalisti/",
           "title": "Città Metropolitana di Palermo cerca 2 giornalisti",
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-palermo-cerca-2-giornalisti/",
           "published_at": "2026-12-27T11:25:59Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -23,7 +123,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-alla-giornalista-mariolina-errico/",
           "published_at": "2026-12-26T20:12:45Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -33,7 +133,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-mimmo-sancineto-archeologo-del-futuro/",
           "published_at": "2026-12-26T11:04:06Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -43,7 +143,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/buon-natale-dalla-redazione-di-giornalisti-italia-3/",
           "published_at": "2026-12-25T15:28:57Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -53,7 +153,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-al-giornalista-carlo-macri/",
           "published_at": "2026-12-24T09:29:24Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -63,7 +163,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/digital-economy/sim-solo-dati-100-giga-5g-tim-business/",
           "published_at": "2026-12-24T06:33:00Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -73,7 +173,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/digital-economy/buon-natale-ai-lettori-di-corcom-2/",
           "published_at": "2026-12-24T06:00:00Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -83,7 +183,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/acque-agitate-alla-gazzetta-del-sud/",
           "published_at": "2026-12-23T21:25:10Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -93,7 +193,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/pino-maniaci-indagato-per-truffa-aggravata/",
           "published_at": "2026-12-23T17:33:44Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -203,7 +303,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/il-grande-imbroglio-dellalgoritmo/",
           "published_at": "2026-12-22T16:38:47Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -233,7 +333,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/un-anno-senza-franco-calabro-la-corda-resta/",
           "published_at": "2026-12-22T11:01:00Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -323,7 +423,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/leonardis-cede-il-tirreno-a-stefano-nesti/",
           "published_at": "2026-12-21T21:32:19Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -333,7 +433,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/il-mattino-di-padova-nel-mirino-dei-vandali/",
           "published_at": "2026-12-21T16:17:19Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -433,7 +533,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/legittima-la-nomina-di-artizzu-alla-tgr-sardegna/",
           "published_at": "2026-12-20T15:52:24Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2316,26 +2416,6 @@
           "last_seen_at": "2026-11-29T14:48:12Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.giornalistitalia.it/il-pane-cultura-e-storia-di-un-bene-essenziale/",
-          "title": "Il pane: cultura e storia di un bene essenziale",
-          "source": "Giornalisti Italia",
-          "url": "https://www.giornalistitalia.it/il-pane-cultura-e-storia-di-un-bene-essenziale/",
-          "published_at": "2026-11-21T18:54:19Z",
-          "last_seen_at": "2026-11-28T14:47:54Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.giornalistitalia.it/non-facciamo-sparire-la-carta-stampata/",
-          "title": "“Non facciamo sparire la carta stampata”",
-          "source": "Giornalisti Italia",
-          "url": "https://www.giornalistitalia.it/non-facciamo-sparire-la-carta-stampata/",
-          "published_at": "2026-11-20T18:21:15Z",
-          "last_seen_at": "2026-11-28T14:47:54Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
         }
       ]
     },
@@ -2344,12 +2424,22 @@
       "name": "Comunicazione PA e Ufficio Stampa",
       "items": [
         {
+          "dedupe_id": "https://www.giornalistitalia.it/concorso-per-addetto-stampa-anche-non-giornalista/",
+          "title": "Concorso per addetto stampa anche non giornalista",
+          "source": "Giornalisti Italia",
+          "url": "https://www.giornalistitalia.it/concorso-per-addetto-stampa-anche-non-giornalista/",
+          "published_at": "2026-12-27T18:29:55Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
+          "search_id": "comunicazione_pa",
+          "search_name": "Comunicazione PA e Ufficio Stampa"
+        },
+        {
           "dedupe_id": "https://www.giornalistitalia.it/comune-di-palermo-cerca-2-giornalisti/",
           "title": "Città Metropolitana di Palermo cerca 2 giornalisti",
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-palermo-cerca-2-giornalisti/",
           "published_at": "2026-12-27T11:25:59Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2410,7 +2500,7 @@
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/23/concorso-new-design-xv-edizione-a-s-2026-2027/",
           "published_at": "2026-12-23T14:56:52Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2420,7 +2510,7 @@
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/23/accreditamento-delle-sezioni-primavera-della-regione-lazio-ai-sensi-dellart-2-della-legge-regionale-n-7-2020-e-della-d-g-r-n-964-2022/",
           "published_at": "2026-12-23T13:57:49Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2581,7 +2671,7 @@
           "source": "IC Donati (Roma)",
           "url": "https://www.icdonati.edu.it/2026/12/22/avviso-pubblico-di-selezione-per-il-reclutamento-di-personale-ata/",
           "published_at": "2026-12-22T09:01:52Z",
-          "last_seen_at": "2026-12-27T12:24:19Z",
+          "last_seen_at": "2026-12-28T15:11:22Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2686,7 +2776,7 @@
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "Liceo Leonardo da Vinci — Terracina (ultime news)",
       "status": "ok",
-      "item_count": 1,
+      "item_count": 0,
       "error_detail": null
     },
     {
@@ -2806,7 +2896,7 @@
       "search_name": "Concorsi PA — Lazio e Campania",
       "source_label": "USR Lazio",
       "status": "ok",
-      "item_count": 3,
+      "item_count": 2,
       "error_detail": null
     },
     {
@@ -2838,7 +2928,7 @@
       "search_name": "Comunicazione PA e Ufficio Stampa",
       "source_label": "Giornalisti Italia",
       "status": "ok",
-      "item_count": 1,
+      "item_count": 2,
       "error_detail": null
     },
     {
