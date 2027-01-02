@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T14:21:59Z",
+  "generated_at": "2027-01-02T12:50:51Z",
   "tool_version": "0.1.0",
   "searches": [
     {
@@ -13,7 +13,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/buon-2027-a-tutti-i-lettori-di-giornalisti-italia/",
           "published_at": "2027-01-01T13:49:51Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -23,7 +23,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/operatore-di-al-jazeera-ucciso-in-un-attacco-di-droni/",
           "published_at": "2026-12-31T18:43:48Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -33,7 +33,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-odoardo-rizzotti-anima-di-bresciaoggi/",
           "published_at": "2026-12-31T17:45:35Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -43,7 +43,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/digital-economy/disney-plus-offerta-prezzi-abbonamenti-sei-mesi/",
           "published_at": "2026-12-31T06:33:00Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -53,7 +53,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/digital-economy/buon-natale-ai-lettori-di-corcom-2/",
           "published_at": "2026-12-31T06:00:00Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -63,7 +63,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-incidenti-decuplicati-in-italia-vertice-a-palazzo-chigi/",
           "published_at": "2026-12-30T14:53:27Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -73,7 +73,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/pa-digitale/sanita-digitale-da-consip-460-milioni-per-la-governance-dei-dati-e-le-soluzioni-ai/",
           "published_at": "2026-12-30T14:32:56Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -83,7 +83,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/lucsi-calabria-si-affida-a-don-michele-dagostino/",
           "published_at": "2026-12-30T14:13:39Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -93,7 +93,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/telco/tlc-offerte-operator-attack-il-tar-conferma-i-paletti-agcom-sui-dati-di-rete/",
           "published_at": "2026-12-30T13:57:06Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -103,7 +103,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/data-center/open-fiber-la-fibra-cambia-passo-data-center-distribuiti-e-iot-per-la-sfida-dei-servizi-digitali/",
           "published_at": "2026-12-30T12:27:20Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -113,7 +113,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/telco/telco-alla-sfida-dellai-nel-2027-limperativo-sara-la-sicurezza/",
           "published_at": "2026-12-30T11:38:36Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -123,7 +123,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/digital-economy/psn-poste-rileva-il-20-da-cdp-e-sale-al-65-con-tim-per-laffondo-sul-cloud-sovrano/",
           "published_at": "2026-12-30T11:34:58Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -133,7 +133,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/apa-nellorbita-dellinformazione-globale-italpress/",
           "published_at": "2026-12-30T11:28:48Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -143,7 +143,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/digital-economy/now-prezzi-abbonamenti-offerte-pass-sport-cinema/",
           "published_at": "2026-12-30T07:11:00Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -153,7 +153,7 @@
           "source": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/report/physical-ai-nel-2035-un-mercato-da-oltre-mille-miliardi-di-dollari/",
           "published_at": "2026-12-29T14:18:13Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -163,7 +163,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/giornalisti-rischiano-fino-a-80-frustate/",
           "published_at": "2026-12-29T12:41:25Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -193,7 +193,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/accademia-di-belle-arti-cerca-giornalista-2/",
           "published_at": "2026-12-29T11:07:10Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -233,7 +233,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/scherza-coi-fanti-e-lascia-stare-i-santi/",
           "published_at": "2026-12-28T16:37:30Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -273,7 +273,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/abbi-cura-format-sulla-relazione-medico-paziente/",
           "published_at": "2026-12-28T11:32:23Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -333,7 +333,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/concorso-per-addetto-stampa-anche-non-giornalista/",
           "published_at": "2026-12-27T18:29:55Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -343,7 +343,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-palermo-cerca-2-giornalisti/",
           "published_at": "2026-12-27T11:25:59Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -353,7 +353,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-alla-giornalista-mariolina-errico/",
           "published_at": "2026-12-26T20:12:45Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -363,7 +363,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-mimmo-sancineto-archeologo-del-futuro/",
           "published_at": "2026-12-26T11:04:06Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -373,7 +373,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/buon-natale-dalla-redazione-di-giornalisti-italia-3/",
           "published_at": "2026-12-25T15:28:57Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -383,7 +383,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/addio-al-giornalista-carlo-macri/",
           "published_at": "2026-12-24T09:29:24Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -403,7 +403,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/acque-agitate-alla-gazzetta-del-sud/",
           "published_at": "2026-12-23T21:25:10Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2138,26 +2138,6 @@
           "search_name": "Comunicazione e uffici stampa"
         },
         {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/da-telco-a-techco-cybersecurity-quantum-e-ai-le-nuove-frontiere-del-business/",
-          "title": "Da Telco a TechCo, cybersecurity, quantum e AI le nuove frontiere del business",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/da-telco-a-techco-cybersecurity-quantum-e-ai-le-nuove-frontiere-del-business/",
-          "published_at": "2026-12-02T15:45:32Z",
-          "last_seen_at": "2026-12-03T05:57:02Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/rangone-e-il-2027-delle-telco-il-cambio-di-postura-regolatoria-puo-aprire-una-nuova-fase/",
-          "title": "Rangone e il 2027 delle telco: “Il cambio di postura regolatoria può aprire una nuova fase”",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/rangone-e-il-2027-delle-telco-il-cambio-di-postura-regolatoria-puo-aprire-una-nuova-fase/",
-          "published_at": "2026-12-02T15:36:53Z",
-          "last_seen_at": "2026-12-03T05:57:02Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
           "dedupe_id": "https://www.giornalistitalia.it/zibibbo-tre-storie-tra-costa-viola-e-vibonese/",
           "title": "Zibibbo: tre storie tra Costa Viola e Vibonese",
           "source": "Giornalisti Italia",
@@ -2174,56 +2154,6 @@
           "url": "https://www.giornalistitalia.it/esami-giornalisti-i-bocciati-chiedono-chiarezza/",
           "published_at": "2026-12-01T15:01:18Z",
           "last_seen_at": "2026-12-08T17:29:47Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/frequenze/frequenze-tlc-il-caso-tedesco-alla-corte-ue-quali-implicazioni-per-il-rinnovo-in-italia/",
-          "title": "Frequenze Tlc, il caso tedesco alla Corte Ue: implicazioni per il rinnovo in Italia?",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/frequenze/frequenze-tlc-il-caso-tedesco-alla-corte-ue-quali-implicazioni-per-il-rinnovo-in-italia/",
-          "published_at": "2026-12-01T14:24:49Z",
-          "last_seen_at": "2026-12-03T05:57:02Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/digital-economy/acquisti-pubblici-consip-innova-il-modello-prezzi-e-tecnologie-aggiornati-ogni-tre-mesi/",
-          "title": "Acquisti pubblici, Consip innova il modello: prezzi e tecnologie aggiornati ogni tre mesi",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/digital-economy/acquisti-pubblici-consip-innova-il-modello-prezzi-e-tecnologie-aggiornati-ogni-tre-mesi/",
-          "published_at": "2026-12-01T11:24:24Z",
-          "last_seen_at": "2026-12-03T05:57:02Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/spaceconomy/bromo-uk-first-chi-difende-la-filiera-italiana/",
-          "title": "Bromo, UK first: chi difende la filiera italiana?",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/spaceconomy/bromo-uk-first-chi-difende-la-filiera-italiana/",
-          "published_at": "2026-12-01T11:07:40Z",
-          "last_seen_at": "2026-12-03T05:57:02Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/lavoro-carriere/equinix-nomina-michiel-eielts-presidente-per-europa-medio-oriente-e-africa/",
-          "title": "Equinix nomina Michiel Eielts presidente per Europa, Medio Oriente e Africa",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/lavoro-carriere/equinix-nomina-michiel-eielts-presidente-per-europa-medio-oriente-e-africa/",
-          "published_at": "2026-12-01T10:47:52Z",
-          "last_seen_at": "2026-12-03T05:57:02Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.corrierecomunicazioni.it/telco/frequenze-satellitari-scatto-ue-sulla-sovranita-assist-alle-telco-sul-direct-to-device/",
-          "title": "Frequenze satellitari, scatto Ue sulla sovranità: assist alle telco sul direct-to-device",
-          "source": "Corriere Comunicazioni",
-          "url": "https://www.corrierecomunicazioni.it/telco/frequenze-satellitari-scatto-ue-sulla-sovranita-assist-alle-telco-sul-direct-to-device/",
-          "published_at": "2026-12-01T10:36:11Z",
-          "last_seen_at": "2026-12-03T05:57:02Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
         },
@@ -2326,16 +2256,6 @@
           "last_seen_at": "2026-12-04T06:37:09Z",
           "search_id": "comunicazione",
           "search_name": "Comunicazione e uffici stampa"
-        },
-        {
-          "dedupe_id": "https://www.giornalistitalia.it/cooperazione-tra-italpress-e-la-tv-libica-hasad/",
-          "title": "Cooperazione tra Italpress e la tv libica Hasad",
-          "source": "Giornalisti Italia",
-          "url": "https://www.giornalistitalia.it/cooperazione-tra-italpress-e-la-tv-libica-hasad/",
-          "published_at": "2026-11-25T11:24:14Z",
-          "last_seen_at": "2026-12-03T05:57:02Z",
-          "search_id": "comunicazione",
-          "search_name": "Comunicazione e uffici stampa"
         }
       ]
     },
@@ -2349,7 +2269,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/accademia-di-belle-arti-cerca-giornalista-2/",
           "published_at": "2026-12-29T11:07:10Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2359,7 +2279,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/concorso-per-addetto-stampa-anche-non-giornalista/",
           "published_at": "2026-12-27T18:29:55Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2369,7 +2289,7 @@
           "source": "Giornalisti Italia",
           "url": "https://www.giornalistitalia.it/comune-di-palermo-cerca-2-giornalisti/",
           "published_at": "2026-12-27T11:25:59Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "comunicazione_pa",
           "search_name": "Comunicazione PA e Ufficio Stampa"
         },
@@ -2420,7 +2340,7 @@
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/23/concorso-new-design-xv-edizione-a-s-2026-2027/",
           "published_at": "2026-12-23T14:56:52Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2430,7 +2350,7 @@
           "source": "USR Lazio",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/23/accreditamento-delle-sezioni-primavera-della-regione-lazio-ai-sensi-dellart-2-della-legge-regionale-n-7-2020-e-della-d-g-r-n-964-2022/",
           "published_at": "2026-12-23T13:57:49Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "concorsi_pa",
           "search_name": "Concorsi PA — Lazio e Campania"
         },
@@ -2561,7 +2481,7 @@
           "source": "USR Lazio — Aree tematiche",
           "url": "https://www.ufficioscolasticoregionalelazio.it/2026/12/30/decreto-ripartizione-tutor-corsi-abilitanti-2026-2027/",
           "published_at": "2026-12-30T10:27:57Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2571,7 +2491,7 @@
           "source": "IC Donati (Roma)",
           "url": "https://www.icdonati.edu.it/2026/12/22/avviso-pubblico-di-selezione-per-il-reclutamento-di-personale-ata/",
           "published_at": "2026-12-22T09:01:52Z",
-          "last_seen_at": "2027-01-01T14:21:59Z",
+          "last_seen_at": "2027-01-02T12:50:51Z",
           "search_id": "pnrr_orientamento",
           "search_name": "PNRR — Orientatrice / Esperto esterno"
         },
@@ -2639,9 +2559,9 @@
       "search_id": "pnrr_orientamento",
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "IC Daniele Manin (Roma)",
-      "status": "error",
+      "status": "ok",
       "item_count": 0,
-      "error_detail": "IC Daniele Manin (Roma): HTTP error fetching 'https://danielemanin.edu.it/feed/': HTTPSConnectionPool(host='danielemanin.edu.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='danielemanin.edu.it', port=443) at 0x7f13d4047dd0>, 'Connection to danielemanin.edu.it timed out. (connect timeout=30.0)'))"
+      "error_detail": null
     },
     {
       "search_id": "pnrr_orientamento",
@@ -2751,9 +2671,9 @@
       "search_id": "pnrr_orientamento",
       "search_name": "PNRR — Orientatrice / Esperto esterno",
       "source_label": "IC Via Aretusa (Roma)",
-      "status": "error",
+      "status": "ok",
       "item_count": 0,
-      "error_detail": "IC Via Aretusa (Roma): malformed feed (<unknown>:94:2: mismatched tag)"
+      "error_detail": null
     },
     {
       "search_id": "pnrr_orientamento",
@@ -2761,7 +2681,7 @@
       "source_label": "IIS Federico Caffè (Roma)",
       "status": "error",
       "item_count": 0,
-      "error_detail": "IIS Federico Caffè (Roma): HTTP error fetching 'https://www.federicocaffe.edu.it/feed/': HTTPSConnectionPool(host='www.federicocaffe.edu.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.federicocaffe.edu.it', port=443) at 0x7f13d40e87d0>, 'Connection to www.federicocaffe.edu.it timed out. (connect timeout=30.0)'))"
+      "error_detail": "IIS Federico Caffè (Roma): HTTP error fetching 'https://www.federicocaffe.edu.it/feed/': 404 Client Error: Not Found for url: https://www.federicocaffe.edu.it/404/"
     },
     {
       "search_id": "pnrr_orientamento",
